@@ -1,0 +1,87 @@
+{
+  "source": {
+    "url": "https://vsbattles.fandom.com/wiki/Saitama",
+    "page_title": "Saitama",
+    "canonical_url": "https://vsbattles.fandom.com/wiki/Saitama",
+    "image_file": null,
+    "image_url": null
+  },
+  "parser_policy": {
+    "uncertainty_handling": "Ignore uncertainty qualifiers and keep listed tier/rank value",
+    "profile_uniqueness": "One profile draft pick may create multiple key-based card variants"
+  },
+  "normalized_profile": {
+    "tier": "5-A",
+    "attack_potency": "5-A, likely higher",
+    "speed": "Massively FTL+",
+    "lifting_strength": "Class T",
+    "striking_strength": "Planet level",
+    "durability": "5-A",
+    "stamina": "Very High",
+    "range": "Standard Melee Range",
+    "intelligence": "Average",
+    "powers_and_abilities": "Superhuman Physical Characteristics, Statistics Amplification, Resistance to Pain Manipulation",
+    "resistances": "Pain Manipulation, Mind Manipulation",
+    "weaknesses": "Overconfident",
+    "key": "Hero Association Arc | Monster Association Arc",
+    "name": "Saitama"
+  },
+  "cards": [
+    {
+      "name": "Saitama (Hero Association Arc)",
+      "key": "Hero Association Arc",
+      "image_url": null,
+      "stats": {
+        "tier": "5-A",
+        "attack_potency": "5-A, likely higher",
+        "speed": "Massively FTL+",
+        "lifting_strength": "Class T",
+        "striking_strength": "Planet level",
+        "durability": "5-A",
+        "stamina": "Very High",
+        "range": "Standard Melee Range",
+        "intelligence": "Average"
+      },
+      "ability_tags": [
+        "Superhuman Physical Characteristics",
+        "Statistics Amplification",
+        "Resistance to Pain Manipulation"
+      ],
+      "resistance_tags": [
+        "Pain Manipulation",
+        "Mind Manipulation"
+      ],
+      "weakness_tags": [
+        "Overconfident"
+      ]
+    },
+    {
+      "name": "Saitama (Monster Association Arc)",
+      "key": "Monster Association Arc",
+      "image_url": null,
+      "stats": {
+        "tier": "5-A",
+        "attack_potency": "5-A, likely higher",
+        "speed": "Massively FTL+",
+        "lifting_strength": "Class T",
+        "striking_strength": "Planet level",
+        "durability": "5-A",
+        "stamina": "Very High",
+        "range": "Standard Melee Range",
+        "intelligence": "Average"
+      },
+      "ability_tags": [
+        "Superhuman Physical Characteristics",
+        "Statistics Amplification",
+        "Resistance to Pain Manipulation"
+      ],
+      "resistance_tags": [
+        "Pain Manipulation",
+        "Mind Manipulation"
+      ],
+      "weakness_tags": [
+        "Overconfident"
+      ]
+    }
+  ]
+}
